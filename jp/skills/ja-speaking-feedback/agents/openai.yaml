@@ -1,0 +1,4 @@
+interface:
+  display_name: "日语口语反馈"
+  short_description: "结合课堂原答开展日语口语反馈，记录判断依据和后续复测任务"
+  default_prompt: "请用 $ja-speaking-feedback 处理这份课堂材料。"

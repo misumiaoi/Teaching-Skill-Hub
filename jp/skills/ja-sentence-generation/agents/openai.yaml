@@ -1,0 +1,4 @@
+interface:
+  display_name: "日语句子生成"
+  short_description: "结合课堂原答开展日语句子生成，记录判断依据和后续复测任务"
+  default_prompt: "请用 $ja-sentence-generation 处理这份课堂材料。"

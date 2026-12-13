@@ -1,0 +1,4 @@
+interface:
+  display_name: "日语省略与指代"
+  short_description: "结合课堂原答开展日语省略与指代，记录判断依据和后续复测任务"
+  default_prompt: "请用 $ja-zero-anaphora 处理这份课堂材料。"

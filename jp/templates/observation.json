@@ -1,0 +1,32 @@
+{
+  "id": null,
+  "language": "ja",
+  "dimension": null,
+  "subject": null,
+  "source": null,
+  "task_type": null,
+  "assessment": null,
+  "grammar": {
+    "category": null,
+    "expression": null,
+    "jlpt_reference": null
+  },
+  "performance": {
+    "recognition": null,
+    "comprehension": null,
+    "discrimination": null,
+    "production": null,
+    "transfer": null,
+    "fluency": null,
+    "pragmatics": null,
+    "retention": null
+  },
+  "evidence": {
+    "original_response": null,
+    "teacher_feedback": null,
+    "corrected_response": null,
+    "delayed_assessment": null
+  },
+  "review": "pending",
+  "training": "excluded"
+}

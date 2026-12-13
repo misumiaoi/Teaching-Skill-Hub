@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env*
+.DS_Store
+local/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.pdf
+*.jpg
+*.png

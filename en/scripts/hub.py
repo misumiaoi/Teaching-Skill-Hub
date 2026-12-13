@@ -61,7 +61,7 @@ def validate_skills():
 
 def export(target, skills):
     target = target.resolve()
-    check(not target.exists() and ROOT not in target.parents, "choose a new external directory")
+    check(not target.exists() and ROOT.parent not in target.parents, "choose a new external directory")
     paths = [p for pair in skills.values() for p in pair]
     paths.append(ROOT / "evaluations/synthetic.json")
     for path in paths:
