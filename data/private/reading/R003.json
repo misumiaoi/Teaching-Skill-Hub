@@ -1,0 +1,12 @@
+{
+  "id": "R003",
+  "dim": "reading",
+  "subject": "B",
+  "title": "联考阅读第一篇",
+  "kind": "答案记录",
+  "source": "影子跟读结果讨论中的阅读环节",
+  "obs": "教师报告答案序列为 DCB。缺题文和口述理由。",
+  "next": "逐题追问定位句，再比较支持与排除理由。",
+  "review": "pending",
+  "training": "excluded"
+}

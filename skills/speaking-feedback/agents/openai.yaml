@@ -1,0 +1,4 @@
+interface:
+  display_name: "口语表达反馈"
+  short_description: "根据口语转写检查回答与问题的关系，安排保留原意的二次表达"
+  default_prompt: "请用 $speaking-feedback 检查这段口语回答。"

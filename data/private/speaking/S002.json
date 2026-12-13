@@ -1,0 +1,12 @@
+{
+  "id": "S002",
+  "dim": "speaking",
+  "subject": null,
+  "title": "个人经历演讲",
+  "kind": "教师笔记",
+  "source": "英语演讲训练笔记",
+  "obs": "教师设计了回到初中时代的提问，拟从具体经历引出观点，结尾将主语换成 you，回到现场听众。",
+  "next": "采集学生自己的开场与结尾，分别标出听众问题和回应。",
+  "review": "pending",
+  "training": "excluded"
+}

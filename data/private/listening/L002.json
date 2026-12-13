@@ -1,0 +1,15 @@
+{
+  "id": "L002",
+  "dim": "listening",
+  "subject": "B",
+  "title": "影子跟读",
+  "kind": "课堂汇总",
+  "source": "影子跟读结果讨论",
+  "obs": "记录为 7 词素、67%。缺音频、原文、作答转写和分母。",
+  "next": "先核对是否与 L001 同材料、同评分方法。分别记录否定遗漏和术语替换。",
+  "review": "pending",
+  "training": "excluded",
+  "morphemes": 7,
+  "reported_percent": 67,
+  "denominator": null
+}

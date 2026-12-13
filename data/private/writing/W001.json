@@ -1,0 +1,14 @@
+{
+  "id": "W001",
+  "dim": "writing",
+  "subject": "D",
+  "title": "四级议论文章节衔接",
+  "kind": "原文",
+  "source": "2026-12-12 四六级作文回忆题",
+  "obs": "教师初读感到多次中断。",
+  "next": "先处理谓语冲突，再核对各场景的学习行为。",
+  "review": "pending",
+  "training": "excluded",
+  "raw": "data/private/writing/W001.txt",
+  "notes": "data/private/writing/W001.md"
+}

@@ -1,0 +1,13 @@
+{
+  "L001": "data/private/listening/L001.json",
+  "L002": "data/private/listening/L002.json",
+  "S001": "data/private/speaking/S001.json",
+  "S002": "data/private/speaking/S002.json",
+  "R001": "data/private/reading/R001.json",
+  "R002": "data/private/reading/R002.json",
+  "R003": "data/private/reading/R003.json",
+  "W001": "data/private/writing/W001.json",
+  "W002": "data/private/writing/W002.json",
+  "W003": "data/private/writing/W003.json",
+  "W004": "data/private/writing/W004.json"
+}

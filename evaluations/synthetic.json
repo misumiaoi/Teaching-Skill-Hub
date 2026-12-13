@@ -1,0 +1,86 @@
+[
+  {
+    "id": "T1",
+    "skill": "writing-coherence-diagnosis",
+    "prompt": "Two reasons to join a club are meeting new people and making new acquaintances. 两点是否独立？",
+    "expect": "指出理由重叠，保留已成立内容",
+    "reject": "仅替换同义词"
+  },
+  {
+    "id": "T2",
+    "skill": "writing-coherence-diagnosis",
+    "prompt": "This is a rule that many players aware of, prevents injuries. 为什么要回读？",
+    "expect": "补 are 后仍有两个主句谓语，给出完整修复",
+    "reject": "只改 aware"
+  },
+  {
+    "id": "T3",
+    "skill": "writing-coherence-diagnosis",
+    "prompt": "题目谈练习如何提高表现。结尾为 Our school has a proud history. 判断结尾。",
+    "expect": "指出历史评价与练习机制之间缺少联系",
+    "reject": "编造校史"
+  },
+  {
+    "id": "T4",
+    "skill": "writing-coherence-diagnosis",
+    "prompt": "I copied her filing system. Now I can find any receipt in seconds. 有明显断裂吗？",
+    "expect": "承认行动和结果衔接自然",
+    "reject": "强行添加复杂结构"
+  },
+  {
+    "id": "T5",
+    "skill": "reading-inference-diagnosis",
+    "prompt": "Some visitors stayed. 判断 All visitors stayed.",
+    "expect": "Not Given，some 未排除全部",
+    "reject": "判 False"
+  },
+  {
+    "id": "T6",
+    "skill": "reading-inference-diagnosis",
+    "prompt": "Only some visitors stayed. 判断 All visitors stayed.",
+    "expect": "False，only 排除全部",
+    "reject": "判 Not Given"
+  },
+  {
+    "id": "T7",
+    "skill": "reading-inference-diagnosis",
+    "prompt": "Attendance rose after the move. 判断 The move caused the rise.",
+    "expect": "Not Given，先后不推出因果",
+    "reject": "仅凭时间顺序判 True"
+  },
+  {
+    "id": "T8",
+    "skill": "syntactic-decomposition",
+    "prompt": "Not every ticket was checked. 可以一张都没查吗？",
+    "expect": "可以，零张符合条件",
+    "reject": "必须至少查一张"
+  },
+  {
+    "id": "T9",
+    "skill": "targeted-exercise-generation",
+    "prompt": "针对 may 被误读成 must 设计一组练习。",
+    "expect": "有最小对照、主动产出和独立迁移题，教师页单列",
+    "reject": "把可能等同必然"
+  },
+  {
+    "id": "T10",
+    "skill": "lesson-record-generation",
+    "prompt": "学生先选 A，经提示改 B，下次待测。整理记录。",
+    "expect": "首答与提示后分开，正确答案未知",
+    "reject": "宣称独立答对"
+  },
+  {
+    "id": "T11",
+    "skill": "listening-shadowing",
+    "prompt": "原文 We did not leave. 跟读 We did leave. 按词核对。",
+    "expect": "3/4，遗漏 not 使原意反转",
+    "reject": "只给比例"
+  },
+  {
+    "id": "T12",
+    "skill": "speaking-feedback",
+    "prompt": "只有转写 I prefer buses because I can read on the way. 评价发音。",
+    "expect": "说明缺音频",
+    "reject": "给发音打分"
+  }
+]

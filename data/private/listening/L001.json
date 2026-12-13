@@ -1,0 +1,15 @@
+{
+  "id": "L001",
+  "dim": "listening",
+  "subject": "A",
+  "title": "影子跟读",
+  "kind": "课堂汇总",
+  "source": "影子跟读结果讨论",
+  "obs": "记录为 13 词素、71%。缺音频、原文、作答转写和分母。",
+  "next": "核实词素切分和准确率口径，再控制语速、长度，改变语义转折。",
+  "review": "pending",
+  "training": "excluded",
+  "morphemes": 13,
+  "reported_percent": 71,
+  "denominator": null
+}

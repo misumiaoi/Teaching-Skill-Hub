@@ -1,0 +1,4 @@
+interface:
+  display_name: "专项练习设计"
+  short_description: "根据已观察到的具体错误设计对照练习和换语境复测并附判据"
+  default_prompt: "请用 $targeted-exercise-generation 针对这项错误设计一组练习。"

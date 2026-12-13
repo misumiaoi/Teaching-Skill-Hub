@@ -1,0 +1,4 @@
+interface:
+  display_name: "阅读推理诊断"
+  short_description: "对照阅读原文和争议选项，区分原文矛盾与证据不足并解释原因"
+  default_prompt: "请用 $reading-inference-diagnosis 根据原文判断这道阅读题。"

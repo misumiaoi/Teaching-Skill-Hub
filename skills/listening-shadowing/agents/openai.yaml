@@ -1,0 +1,4 @@
+interface:
+  display_name: "听力与跟读记录"
+  short_description: "按听力材料和计分单位核对跟读中的遗漏、替换和提示后表现"
+  default_prompt: "请用 $listening-shadowing 核对这份影子跟读记录。"

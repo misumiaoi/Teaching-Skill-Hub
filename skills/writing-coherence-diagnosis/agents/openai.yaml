@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语作文连贯性诊断"
+  short_description: "定位英文作文中需要回读的位置，检查分论点是否各自提供了理由"
+  default_prompt: "请用 $writing-coherence-diagnosis 定位这篇作文的回读点并给出最小修改。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "课堂记录整理"
+  short_description: "将课堂笔记整理为可核查的表现记录并区分教师推测和复测计划"
+  default_prompt: "请用 $lesson-record-generation 整理这份课堂笔记并标明待核实内容。"

@@ -1,0 +1,13 @@
+{
+  "id": "W002",
+  "dim": "writing",
+  "subject": "E",
+  "title": "四级议论文分论点",
+  "kind": "讨论摘要",
+  "source": "2026-12-12 四六级作文回忆题",
+  "obs": "此前分析认为两个理由可能重复。",
+  "next": "取得全文后核实论点是否独立。",
+  "review": "pending",
+  "training": "excluded",
+  "notes": "data/private/writing/W002.md"
+}

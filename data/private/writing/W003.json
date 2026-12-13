@@ -1,0 +1,14 @@
+{
+  "id": "W003",
+  "dim": "writing",
+  "subject": "F",
+  "title": "雅思雨水流程图",
+  "kind": "原文",
+  "source": "雅思写作补充课程",
+  "obs": "有完整作文，尚缺流程图。",
+  "next": "分开检验动词配价和图示事实。",
+  "review": "pending",
+  "training": "excluded",
+  "raw": "data/private/writing/W003.txt",
+  "notes": "data/private/writing/W003.md"
+}

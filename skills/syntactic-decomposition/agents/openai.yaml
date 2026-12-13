@@ -1,0 +1,4 @@
+interface:
+  display_name: "句法与作用域分析"
+  short_description: "通过限定动词和从句边界拆解长难句，核对否定与量词的范围"
+  default_prompt: "请用 $syntactic-decomposition 拆解这个长难句并解释否定范围。"
