@@ -1,3 +1,7 @@
 {
-  "W004": "en/data/private/writing/W004.json"
+  "W004": "en/data/private/writing/W004.json",
+  "JP-S001": "jp/data/private/speaking/JP-S001.json",
+  "JP-R001": "jp/data/private/reading/JP-R001.json",
+  "JP-W001": "jp/data/private/writing/JP-W001.json",
+  "JP-W002": "jp/data/private/writing/JP-W002.json"
 }

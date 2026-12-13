@@ -1,4 +1,4 @@
 interface:
   display_name: "中英日跨语言迁移"
-  short_description: "结合课堂原答开展中英日跨语言迁移，记录判断依据和后续复测任务"
-  default_prompt: "请用 $cross-linguistic-transfer 处理这份课堂材料。"
+  short_description: "在中英日三语间对照全称/特称否定、引用时态、冠词与修饰语序并验证母语迁移假设"
+  default_prompt: "请用 $cross-linguistic-transfer 对照这组中英日表达允许与排除的情境，检验是否存在母语迁移。"

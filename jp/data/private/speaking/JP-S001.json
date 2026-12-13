@@ -1,0 +1,32 @@
+{
+  "id": "JP-S001",
+  "language": "ja",
+  "dimension": "speaking",
+  "subject": "JP-A",
+  "source": "Google Drive JP class in 2026 (2026-08-08 / 2026-08-15 / 2026-09-23 / 2026-09-26)",
+  "task_type": "日语授受视角、尊敬语/谦让语动作主体与直接引用口语表达",
+  "assessment": "JLPT N2 / 商务会话",
+  "grammar": {
+    "category": "授受动词・敬语方向・直接引用・请求语体",
+    "expression": "あげる／もらう／くれる／教える・教わる／申す vs 申し上げる／～ていただければ幸いです／～と思う",
+    "jlpt_reference": "N2"
+  },
+  "performance": {
+    "recognition": "梳理了尊敬语（对方动作）与谦让语（己方动作）核心对照表及授受视角翻转规则",
+    "comprehension": null,
+    "discrimination": "需重点区分自我介绍「と申します」与对上位陈述「申し上げます」、以及对上司使用「お疲れ様」而非「ご苦労様」",
+    "production": "在含判断断言从句与授受方向复合句中偶发视角倒置或从句时态不协调",
+    "transfer": null,
+    "fluency": null,
+    "pragmatics": "仅基于书面笔记，缺录音与即时应答时长数据",
+    "retention": null
+  },
+  "evidence": {
+    "original_response": "课堂记录保留教师敬语对照框架与实时句型操练，缺独立口语录音与逐字首答。",
+    "teacher_feedback": "先锁定说话人、听者、行为主体与受益人，再决定尊敬/谦让与授受方向，并以角色互换检验语体切换。",
+    "corrected_response": null,
+    "delayed_assessment": "布置同一请求场景的两次角色扮演（对同学 vs 对外部客户），分别记录首答与角色互换复说。"
+  },
+  "review": "pending",
+  "training": "excluded"
+}

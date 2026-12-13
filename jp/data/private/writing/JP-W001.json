@@ -1,0 +1,32 @@
+{
+  "id": "JP-W001",
+  "language": "ja",
+  "dimension": "writing",
+  "subject": "JP-A",
+  "source": "Google Drive JP class in 2026 (2026-10-01 / 2026-10-08 / 2026-10-18 JTEST)",
+  "task_type": "J.TEST 文法辨析、连词成句与句首句尾一致性训练",
+  "assessment": "J.TEST",
+  "grammar": {
+    "category": "情态推断・逆接评价・古语否定・句子三一致",
+    "expression": "はずだ／に相違ない／ものの／～てはかなわない／～たら最後／っぱなし／～ざるを得ない／～かねない／～ないことには",
+    "jlpt_reference": "N2-N1"
+  },
+  "performance": {
+    "recognition": "课堂覆盖高频 J.TEST 句型与选择题核对，缺完整逐题首答错因明细",
+    "comprehension": "经语境例句对比后可区分合理推断、逆接让步与负面持续状态",
+    "discrimination": "全称/特称否定与确信度梯度仍需通过最小对照题复核",
+    "production": "造句与改错中易出现时态一致、主谓一致或肯否呼应断裂",
+    "transfer": null,
+    "fluency": null,
+    "pragmatics": null,
+    "retention": null
+  },
+  "evidence": {
+    "original_response": "课堂笔记含部分选择题答案序列及实时造句草稿，未独立归档未经提示的逐题初稿。",
+    "teacher_feedback": "总结排序题“首空前+末空后+句末逆推”法，以及造句后必检的时态一致、主谓一致与肯否一致三项核对。",
+    "corrected_response": null,
+    "delayed_assessment": "围绕同一目标句型分别布置词块排序与无提示自主填空，核对其他自然语序并记录两次表现。"
+  },
+  "review": "pending",
+  "training": "excluded"
+}

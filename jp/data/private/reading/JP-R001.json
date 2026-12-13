@@ -1,0 +1,32 @@
+{
+  "id": "JP-R001",
+  "language": "ja",
+  "dimension": "reading",
+  "subject": "JP-A",
+  "source": "Google Drive JP class in 2026 (2026-06-22 Reading 1 / 2026-09-29)",
+  "task_type": "中长篇阅读背景推断与文章重心识别",
+  "assessment": "JLPT N2 / N1",
+  "grammar": {
+    "category": "文章重心・引用边界・修饰与名词化",
+    "expression": "～という／しかし／もっとも重要なこと／～の＋格助詞／のは～からだ",
+    "jlpt_reference": "N2"
+  },
+  "performance": {
+    "recognition": "观察到需结合转折与判断结构定位作者立场，缺逐题首答记录",
+    "comprehension": "在教师梳理判断/转折/递进信号后可区分传统观念与现实变化",
+    "discrimination": null,
+    "production": null,
+    "transfer": null,
+    "fluency": null,
+    "pragmatics": null,
+    "retention": null
+  },
+  "evidence": {
+    "original_response": "课堂文档仅保留阅读文本与教师结构标注，缺学习者独立首答选项。",
+    "teacher_feedback": "强调以判断关系、转折词、文章重心句型及引用边界锁定作者观点，区分连体限定与动词名词化。",
+    "corrected_response": null,
+    "delayed_assessment": "发放同难度新短文，要求先划出转折与引用边界再独立作答，单独记录首答与理由。"
+  },
+  "review": "pending",
+  "training": "excluded"
+}

@@ -1,6 +1,8 @@
 # 阅读 · 読解
 
-长修饰语、零照应、指示词、作者立场、信息检索和多文本对照。
+长修饰语、零照应、指示词、判断/转折/递进信号、文章重心、引用边界、信息检索和多文本对照。
+
+课堂高频核对要点：先圈出判断结构（`～は～だ / に過ぎない / と思う`）、转折与递进词及引用边界（`～という / と言われている`），区分被引用的传统观念与作者最终立场。
 
 ## 模拟课堂任务
 
@@ -10,4 +12,4 @@
 
 区分有条件的意愿与已经报名的事实。不能据此认定报名少是收费导致的。
 
-相关技能见[日语阅读推理](../skills/ja-reading-inference/SKILL.md)、[日语省略与指代](../skills/ja-zero-anaphora/SKILL.md)。用[记录模板](../templates/observation.json)分别保存首答与复测。
+相关技能见[日语阅读推理](../skills/ja-reading-inference/SKILL.md)、[日语省略与指代](../skills/ja-zero-anaphora/SKILL.md)。私有参考案例见 [JP-R001](../data/private/reading/JP-R001.json)。用[记录模板](../templates/observation.json)分别保存首答与复测。

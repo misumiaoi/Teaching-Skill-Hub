@@ -1,4 +1,4 @@
 interface:
   display_name: "日语写作连贯性"
-  short_description: "结合课堂原答开展日语写作连贯性，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-writing-coherence 处理这份课堂材料。"
+  short_description: "定位日语作文与邮件的回读断点、主谓/时态/肯否一致、文体混用及论据缺口"
+  default_prompt: "请用 $ja-writing-coherence 诊断这篇日语习作或邮件的连贯性问题，并安排局部复写。"

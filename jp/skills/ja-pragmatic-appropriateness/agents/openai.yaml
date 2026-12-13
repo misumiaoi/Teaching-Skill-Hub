@@ -1,4 +1,4 @@
 interface:
   display_name: "日语语用与敬语"
-  short_description: "结合课堂原答开展日语语用与敬语，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-pragmatic-appropriateness 处理这份课堂材料。"
+  short_description: "核对内外与上下级关系，诊断尊敬语/谦让语动作主体、授受视角及请求婉拒语体"
+  default_prompt: "请用 $ja-pragmatic-appropriateness 检查这段日语表达是否符合人物关系与场合，并给出单变量对照。"

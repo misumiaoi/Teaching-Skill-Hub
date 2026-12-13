@@ -1,4 +1,4 @@
 interface:
   display_name: "日语听力诊断"
-  short_description: "结合课堂原答开展日语听力诊断，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-listening-diagnosis 处理这份课堂材料。"
+  short_description: "拆解日语听解的音声缩约、信息保持、句末否定修正与行动选择，设计单变量复测"
+  default_prompt: "请用 $ja-listening-diagnosis 核对这份日语听力或跟读作答，定位句末修正或遗漏点。"

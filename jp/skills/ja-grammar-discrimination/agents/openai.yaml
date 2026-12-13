@@ -1,4 +1,4 @@
 interface:
   display_name: "相似语法辨析"
-  short_description: "结合课堂原答开展相似语法辨析，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-grammar-discrimination 处理这份课堂材料。"
+  short_description: "在同一语境中比较日语句型的接续、推断确信度、主观意愿与客观征兆及语体差异"
+  default_prompt: "请用 $ja-grammar-discrimination 辨析这组易混日语句型并给出只改一个条件的最小对照题。"
