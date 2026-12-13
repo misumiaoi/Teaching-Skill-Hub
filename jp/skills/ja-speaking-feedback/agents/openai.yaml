@@ -1,4 +1,4 @@
 interface:
   display_name: "日语口语反馈"
-  short_description: "结合课堂原答开展日语口语反馈，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-speaking-feedback 处理这份课堂材料。"
+  short_description: "核查日语对话的回应闭环、常敬体一致、授受视角与叙事/说理顺序，安排角色互换复说"
+  default_prompt: "请用 $ja-speaking-feedback 评价这段日语口语转写，给出最小修改并设计角色互换复说。"

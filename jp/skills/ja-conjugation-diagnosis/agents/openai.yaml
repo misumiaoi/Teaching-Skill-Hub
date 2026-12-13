@@ -1,4 +1,4 @@
 interface:
   display_name: "日语活用诊断"
-  short_description: "结合课堂原答开展日语活用诊断，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-conjugation-diagnosis 处理这份课堂材料。"
+  short_description: "逐层拆解动词与形容词活用、使役被动同形消歧、古语否定接续及时态与体偏差"
+  default_prompt: "请用 $ja-conjugation-diagnosis 逐层检查这处日语活用与复合谓语，指出最早出错的连接点。"

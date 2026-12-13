@@ -1,4 +1,4 @@
 interface:
   display_name: "日语助词与格关系"
-  short_description: "结合课堂原答开展日语助词与格关系，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-particle-analysis 处理这份课堂材料。"
+  short_description: "依据谓语自他与参与者角色诊断格助词、は/が焦点及动词名词化黏着问题"
+  default_prompt: "请用 $ja-particle-analysis 分析这句日语的格助词用法并说明替换后的语义变化。"

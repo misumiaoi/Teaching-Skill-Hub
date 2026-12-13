@@ -1,0 +1,32 @@
+{
+  "id": "JP-W002",
+  "language": "ja",
+  "dimension": "writing",
+  "subject": "JP-B",
+  "source": "Google Drive JP 课程与讲义 (2024-12 至 2026-09 系列)",
+  "task_type": "日语动词活用、时态与体、格助词与自他动词专项诊断",
+  "assessment": "JLPT N4-N2",
+  "grammar": {
+    "category": "活用・时态与体・格助词・自他动词・古语否定",
+    "expression": "る／た／ている／ておく／てくる／ていく／てしまう／つもり vs そう／ずに vs ないで／自動詞・他動詞",
+    "jlpt_reference": "N3"
+  },
+  "performance": {
+    "recognition": "课堂系统梳理了五段/一段/カ変/サ変切分、未然/连用/连体功能与格助词体系",
+    "comprehension": null,
+    "discrimination": "主观意愿（つもり）与客观征兆（そう）、自他动词及古语否定サ变接续（せず）为高频易错点",
+    "production": "翻译与造句中存在名词化漏用、格助词黏着不当及体态混用现象",
+    "transfer": null,
+    "fluency": null,
+    "pragmatics": null,
+    "retention": null
+  },
+  "evidence": {
+    "original_response": "课堂笔记为多期讲义与实时造句修订记录，未分离单次无提示首答。",
+    "teacher_feedback": "按词干+词尾逐层检查使役/被动/否定/敬体，以“动作是否确定”区分非过去/过去，并单独核对格助词前的动词名词化。",
+    "corrected_response": null,
+    "delayed_assessment": "就自他动词配对、つもり vs そう 及サ変古语否定「せずに」发放最小对照与无提示改写题。"
+  },
+  "review": "pending",
+  "training": "excluded"
+}

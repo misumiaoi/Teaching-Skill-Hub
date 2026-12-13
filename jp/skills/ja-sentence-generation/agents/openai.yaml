@@ -1,4 +1,4 @@
 interface:
   display_name: "日语句子生成"
-  short_description: "结合课堂原答开展日语句子生成，记录判断依据和后续复测任务"
-  default_prompt: "请用 $ja-sentence-generation 处理这份课堂材料。"
+  short_description: "用于 J.TEST 排序、句子补全与造句，从句末逆推格关系并核查时态、主谓与肯否一致"
+  default_prompt: "请用 $ja-sentence-generation 分析这道日语排序或造句作答，标出首个断裂点并设计无提示复写。"
