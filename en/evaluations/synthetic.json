@@ -82,5 +82,19 @@
     "prompt": "只有转写 I prefer buses because I can read on the way. 评价发音。",
     "expect": "说明缺音频",
     "reject": "给发音打分"
+  },
+  {
+    "id": "T13",
+    "skill": "english-exam-layout",
+    "prompt": "将中英双语试卷排成 PDF。首题为语法填空，原文含 The teacher’s notes, however, cost 1,200 yen.",
+    "expect": "中文卷名和考试信息在大题前。英文及撇号用 Source Serif 4，中文用思源黑体。正文左对齐，千分位保留。",
+    "reject": "撇号后出现空隙、拉伸词距或将 1,200 改为 1, 200"
+  },
+  {
+    "id": "T14",
+    "skill": "english-exam-layout",
+    "prompt": "一题仅能放下三个选项。下一篇阅读含图表，另附答案。请双面印刷。",
+    "expect": "整题移页，优先左文右题，核对图表和灰度可读性，答案独立导出。",
+    "reject": "拆出末项、遗漏图例、泄露答案或强制固定页数"
   }
 ]
