@@ -11,7 +11,7 @@ description: 重排、制作或修订英语试卷、模拟卷、专项练习卷�
 
 ## 版面与阅读顺序
 - A4 纵向，左右各 17 mm，上下各约 15 mm。页眉小字标识地区和科目，页脚显示卷别、当前页和总页数。只使用原稿已有的考试信息。
-- 首页先居中排中文主标题。地区、学年度与考试名称一行约 15 pt，科目卷名另起一行约 22 至 24 pt，加粗。其下为时长、分值和班级姓名栏。遇到单行标题或全英文卷，按原稿调整。
+- 首页先居中排中文主标题。地区、学年度与考试名称一行约 15 pt，科目卷名另起一行约 22 至 24 pt，加粗。其下按原稿列出时长和分值，保留姓名栏，试题卷所有页面均去掉班级栏。遇到单行标题或全英文卷，按原稿调整。
 - 考试信息下加细分隔线，再开始正文一级标题，例如 I. Grammar and Vocabulary。各大题同级，Section 和题号范围降一级，篇名再降一级。续页用简短页眉指明所属部分。标题和 Directions 随首段或第一题排在同页。
 - 英文、数字、英文标点使用 Source Serif 4，中文与中文标点使用思源黑体简体中文。嵌入常规和粗体，原文斜体使用相应字形。英文优先匹配，中文回退。缺字体时先安装或随文档加载，无法取得时说明替代方案。
 - 正文约 12 至 12.6 pt，行高 1.4 至 1.55，段后约 0.5 em。正文、题干、选项、说明、表格文字及答案均左对齐，右缘自然。关闭分散对齐、自动断词和额外字距。英文所有格与缩写撇号紧贴单词，英文逗号前无空格，后接普通单词时留一个半角空格。千分位、网址、代码、引文标点组合及作答空白按原意保留。
@@ -24,19 +24,19 @@ description: 重排、制作或修订英语试卷、模拟卷、专项练习卷�
 5. 先调整段间距和选项列数，再小范围调整字号。紧凑表格或完形正文尽量保持 10.5 pt 以上。超过整页时允许增加页数，长文在完整段落间续排并标注篇名；超长单题确需拆页时在完整小问之间断开，重复必要条件并告知教师。禁止压扁字体、裁切或固定套用样卷页数。
 
 ## 印刷配色与样式
-参考 [Li 工作台的莫兰迪配色](https://github.com/Li-ma21/li-workspace-builder/blob/main/SKILL.md)。纸面白底，深褐灰正文，奶白说明区，灰绿强调线，灰蓝表格分区，浅米咖细边框。灰粉仅用于教师版少量标记。浅色只作辅助，题号、答案、图例均须可在黑白复印时辨认。使用 HTML 时可直接采用下列基础样式，其他工具按相同参数设置。
+参考 [Li 工作台的莫兰迪配色](https://github.com/Li-ma21/li-workspace-builder/blob/main/SKILL.md)。试题卷与两版答题卡统一采用莫兰迪蓝色系。纸面白底，正文用深蓝灰 #2F4356，说明区用浅蓝 #E2EBF2，强调线用 #718FA7，表格分区用 #EDF2F7，细边框用 #849DB0。灰粉仅用于教师版少量标记。浅色只作辅助，题号、答案、图例均须可在黑白复印时辨认。使用 HTML 时可直接采用下列基础样式，其他工具按相同参数设置。
 
 ```css
 @page { size: A4; margin: 15mm 17mm; }
-body { font: 12pt/1.48 "Source Serif 4","Source Han Sans CN VF","Source Han Sans CN",serif; color:#4A443B; background:white; }
+body { font: 12pt/1.48 "Source Serif 4","Source Han Sans CN VF","Source Han Sans CN",serif; color:#2F4356; background:white; }
 p,li,td,th,.stem,.choice,.directions,.answer { text-align:left; letter-spacing:normal; word-spacing:normal; hyphens:none; }
 p { margin:0 0 .5em; widows:3; orphans:3; }
 .paper-title { text-align:center; font-size:23pt; font-weight:700; }
 h1,h2,h3,.directions { break-after:avoid; }
 .question,tr,figure,.bank,.prompt { break-inside:avoid; }
-.directions { background:#F2EDE3; border-left:3pt solid #8FA089; padding:6pt 9pt; }
-table { border-collapse:collapse; border-top:1.5pt solid #9AA5B0; }
-td,th { border-bottom:.6pt solid #C8BDA9; padding:3pt 5pt; }
+.directions { background:#E2EBF2; border-left:3pt solid #718FA7; padding:6pt 9pt; }
+table { border-collapse:collapse; border-top:1.5pt solid #647F94; }
+td,th { border-bottom:.6pt solid #849DB0; padding:3pt 5pt; }
 .blank { display:inline-block; min-width:3.5em; text-align:center; white-space:nowrap; border-bottom:1px solid currentColor; }
 ```
 
