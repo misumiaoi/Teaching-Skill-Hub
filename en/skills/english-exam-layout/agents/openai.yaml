@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语试卷排版"
+  short_description: "中英文分字体、正文左对齐和莫兰迪配色的双面英语试卷排版与校验"
+  default_prompt: "请用 $english-exam-layout 重排这份英语试卷，核对分页、标点和图表，分开导出学生卷和原有答案。"
